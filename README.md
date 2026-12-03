@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🔎_Open_to-Summer_2027_research_%2F_ML_internships-2ea44f?style=for-the-badge" alt="Open to Summer 2027 internships"/>
+  <img src="https://img.shields.io/badge/🔎_Open_to-Summer_internships_(research_%2F_ML)-2ea44f?style=for-the-badge" alt="Open to summer internships"/>
 </p>
 
 ---
@@ -34,7 +34,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/zalishmahmud/LiteSR">🧠 LiteSR</a></h4>
-      <sub><b>CAIS 2026 Workshop · AI Agents for Discovery in the Wild</b></sub>
+      <sub><b>CAIS 2026 Workshop · AI Agents for Discovery in the Wild</b> · <a href="https://ai-discovery-in-the-wild.github.io/papers/wH1Inz5ATo.pdf">paper</a></sub>
       <p>Two LLM agents that discover scientific equations from data. A literature agent retrieves relevant papers (RAG over a Milvus vector index) and guides an LLM-driven evolutionary program search.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -62,7 +62,7 @@
 
 | Year | Paper | Venue |
 |:---:|---|---|
-| 2026 | **LiteSR:** Literature-Guided Agentic Retrieval for Symbolic Regression · [code](https://github.com/zalishmahmud/LiteSR) | CAIS 2026 Workshop |
+| 2026 | **[LiteSR:](https://ai-discovery-in-the-wild.github.io/papers/wH1Inz5ATo.pdf)** Literature-Guided Agentic Retrieval for Symbolic Regression · [code](https://github.com/zalishmahmud/LiteSR) | CAIS 2026 Workshop |
 | 2025 | **[ImpuGAN:](https://www.arxiv.org/pdf/2512.05950)** Learning Conditional Generative Models for Robust Data Imputation | IEEE BigData 2025 |
 | 2024 | **[Explainable Deepfake Video Detection](https://arxiv.org/abs/2404.12841)** using CNN and CapsuleNet | arXiv |
 | 2021 | **[Cyberbullying Detection](https://arxiv.org/abs/2106.04506)** using deep neural networks on Bangla social media comments | arXiv |
