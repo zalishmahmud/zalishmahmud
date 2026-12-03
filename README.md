@@ -1,50 +1,98 @@
-<h1 align="center">A Systematic Analysis of Zalish Mahmud</h1>
-<h3 align="center">PhD Student & Research Assistant @ UTEP | Former Industrial Agent (WellDev)</h3>
+<h1 align="center">Hi, I'm Zalish Mahmud 👋</h1>
 
-- 🎓 **Current Status**: Investigating complex neural phenomena at the University of Texas at El Paso (UTEP).
-- 🧪 **Primary Research**: Deep Learning models.
-- 🌱 **Recent Breakthrough**: Published **IMPUGAN** at IEEE BigData 2025 convincing GANs to fix broken data.
-- 👨‍💻 **Legacy Artifacts**: Three years of industrial-scale engineering at WellDev (2022-2025), surviving the transition from Rails monoliths to PyTorch tensors.
-- 💬 **Ask me about**: PyTorch, TensorFlow, and why my Valorant rank is inversely proportional to my research output.
-- 📫 **How to reach me**: [zalishmahmud1@gmail.com](mailto:zalishmahmud1@gmail.com).
-- 🌐 **Website**: [zalish.vercel.app](https://zalish.vercel.app/)
-
-<h3 align="left">Connect:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/zalish" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="zalish" height="30" width="40" /></a>
-<a href="https://www.instagram.com/zalishmahmud" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="zalish" height="30" width="40" /></a>
+<p align="center">
+  <b>CS PhD student at UTEP</b> · LLM agents · generative models · AI for science<br/>
+  3+ years of production software engineering before the PhD
 </p>
 
-<h3 align="left">Methodological Apparatus (Tech Stack):</h3>
-
-**Research & Deep Learning**
-<p align="left"> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> 
+<p align="center">
+  <a href="https://zali.sh"><img src="https://img.shields.io/badge/Website-zali.sh-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://scholar.google.com/citations?user=JgpdckEAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+  <a href="https://linkedin.com/in/zalish"><img src="https://img.shields.io/badge/LinkedIn-zalish-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:hi@zali.sh"><img src="https://img.shields.io/badge/Email-hi%40zali.sh-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-**Infrastructure & Engineering**
-<p align="left"> 
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-</p>
-
-**Legacy / Industrial Stack**
-<p align="left"> 
-  <a href="https://rubyonrails.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
+<p align="center">
+  <img src="https://img.shields.io/badge/🔎_Open_to-Summer_2027_research_%2F_ML_internships-2ea44f?style=for-the-badge" alt="Open to Summer 2027 internships"/>
 </p>
 
 ---
 
-### Recent Experimental Results
-- **[IMPUGAN](https://www.arxiv.org/pdf/2512.05950)** (IEEE BigData 2025): Robust data imputation via conditional generative models.
-- **[Explainable Deepfake Detection](https://arxiv.org/abs/2404.12841)**: Identifying generative lies using CapsuleNets.
-- **[Cyberbullying Detection](https://arxiv.org/abs/2106.04506)**: NLP analysis of harassment patterns in Bangla.
-- **[Bangla Text Dataset](https://arxiv.org/abs/2102.02478)**: Exploratory analysis and dataset creation for harassment detection.
+### 🧑‍🔬 About me
 
-<p align="center"><i>"Turning coffee and GPU hours into research drafts since 2025."</i></p>
+- 🎓 **PhD student & Graduate Research Assistant** in Computer Science at the University of Texas at El Paso (since 2025)
+- 🔬 **Research:** deep learning, LLM agents with retrieval (RAG), and conditional generative models
+- 💼 **Before the PhD:** Software Engineer at **WellDev** (2022–2025), building full-stack features for a Swiss real-estate platform and a flight booking platform with Rails, React and PostgreSQL
+- 🏆 **2nd Runner-Up**, WellDev × tessi RAG LLM Hackathon (2024)
+- 🎮 Ask me about PyTorch, LLM agents, or why my Valorant rank is inversely proportional to my research output
+
+---
+
+### 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/zalishmahmud/LiteSR">🧠 LiteSR</a></h4>
+      <sub><b>CAIS 2026 Workshop · AI Agents for Discovery in the Wild</b></sub>
+      <p>Two LLM agents that discover scientific equations from data. A literature agent retrieves relevant papers (RAG over a Milvus vector index) and guides an LLM-driven evolutionary program search.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/zalishmahmud/impuganBigData2025">🧩 ImpuGAN</a></h4>
+      <sub><b>IEEE BigData 2025</b> · <a href="https://www.arxiv.org/pdf/2512.05950">paper</a></sub>
+      <p>A conditional GAN that fills in missing values in mixed-type tabular data and generates conditional samples, with soft and hard (logit-override) conditioning.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+        <img src="https://img.shields.io/badge/GANs-555555?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📄 Publications
+
+| Year | Paper | Venue |
+|:---:|---|---|
+| 2026 | **LiteSR:** Literature-Guided Agentic Retrieval for Symbolic Regression · [code](https://github.com/zalishmahmud/LiteSR) | CAIS 2026 Workshop |
+| 2025 | **[ImpuGAN:](https://www.arxiv.org/pdf/2512.05950)** Learning Conditional Generative Models for Robust Data Imputation | IEEE BigData 2025 |
+| 2024 | **[Explainable Deepfake Video Detection](https://arxiv.org/abs/2404.12841)** using CNN and CapsuleNet | arXiv |
+| 2021 | **[Cyberbullying Detection](https://arxiv.org/abs/2106.04506)** using deep neural networks on Bangla social media comments | arXiv |
+| 2021 | **[Bangla Text Dataset](https://arxiv.org/abs/2102.02478)** and exploratory analysis for online harassment detection | arXiv |
+
+---
+
+### 🛠️ Tech stack
+
+**ML & research**<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLM_agents_%26_RAG-6E40C9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white"/>
+
+**Engineering & infrastructure**<br/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+
+**Web**<br/>
+<img src="https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+
+---
+
+<p align="center"><i>Turning coffee and GPU hours into research since 2025 ☕⚡</i></p>
